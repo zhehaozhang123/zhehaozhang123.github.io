@@ -29,4 +29,16 @@
 
 @import "theme-toggle";
 
+main > .post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  > li { padding: 1.5rem 0; }
+  > li + li { border-top: 1px solid var(--border-color); }
+  .post-meta { font-size: .9rem; }
+  h3 { margin: .35rem 0 .5rem; line-height: 1.3; text-wrap: balance; }
+  .post-excerpt p { margin: 0; }
+}
+
 @import "print";

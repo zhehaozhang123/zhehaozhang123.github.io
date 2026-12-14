@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+{% include research-head.html %}
+<body>
+<main id="top">
+<nav class="ot-nav" aria-label="Site"><a href="{{ '/blog/' | relative_url }}">← All posts</a><button id="reading-theme" type="button" hidden>Dark mode</button></nav>
+<header>
+<h1><picture>
+  <source type="image/webp" media="(max-width: 600px)" srcset="{{ '/assets/blog/out-of-turn/cover.webp' | relative_url }}">
+  <img fetchpriority="high" width="1983" height="793" src="{{ '/assets/blog/out-of-turn/cover.png' | relative_url }}" alt="Out of Turn">
+</picture></h1>
+<p class="subtitle">Full-Duplex Models and the Road to General Real-Time Agents</p>
+<p class="ot-meta"><a href="{{ '/' | relative_url }}">Zhehao Zhang</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time> · 24 min read</p>
+</header>
+{{ content }}
+<footer class="ot-nav"><a href="{{ '/blog/' | relative_url }}">← All posts</a><a href="#top">Back to top ↑</a></footer>
+</main>
+<script src="{{ '/assets/blog/out-of-turn/article.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

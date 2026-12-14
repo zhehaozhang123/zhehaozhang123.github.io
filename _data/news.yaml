@@ -1,4 +1,7 @@
 # Newest first. Each entry: date (display string) + html (supports <a> links).
+- date: "2026 Dec"
+  html: '&#x270D;&#xFE0F; New blog post: <a href="/blog/out-of-turn/">Out of Turn: Full-Duplex Models and the Road to General Real-Time Agents</a>.'
+
 - date: "2026 Nov"
   html: '&#x1F3A5; My <a href="https://osu-nlp-group.github.io/SkillHarm/">SkillHarm</a> oral presentation at EMNLP 2026 is now <a href="https://drive.google.com/file/d/13qwpLEpJjJJVGGnf113K8bYIl8rAJFY7/view?usp=sharing">available to watch</a>.'
 
